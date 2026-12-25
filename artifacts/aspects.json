@@ -1,0 +1,142 @@
+{
+  "n_reviews": 20491,
+  "aspects": {
+    "room": {
+      "reviews_mentioned": 18156,
+      "share_of_reviews": 0.886,
+      "positive": 12200,
+      "negative": 1795,
+      "neutral": 4161,
+      "positive_share_of_polar": 0.8717,
+      "mean_rating": 3.935,
+      "mean_rating_when_positive": 4.269,
+      "mean_rating_when_negative": 2.573,
+      "rating_gap_pos_minus_neg": 1.697
+    },
+    "staff_service": {
+      "reviews_mentioned": 16257,
+      "share_of_reviews": 0.7934,
+      "positive": 11785,
+      "negative": 1373,
+      "neutral": 3099,
+      "positive_share_of_polar": 0.8957,
+      "mean_rating": 3.992,
+      "mean_rating_when_positive": 4.294,
+      "mean_rating_when_negative": 2.545,
+      "rating_gap_pos_minus_neg": 1.749
+    },
+    "location": {
+      "reviews_mentioned": 15786,
+      "share_of_reviews": 0.7704,
+      "positive": 10925,
+      "negative": 832,
+      "neutral": 4029,
+      "positive_share_of_polar": 0.9292,
+      "mean_rating": 4.039,
+      "mean_rating_when_positive": 4.156,
+      "mean_rating_when_negative": 3.311,
+      "rating_gap_pos_minus_neg": 0.844
+    },
+    "food_breakfast": {
+      "reviews_mentioned": 13904,
+      "share_of_reviews": 0.6785,
+      "positive": 8248,
+      "negative": 1528,
+      "neutral": 4128,
+      "positive_share_of_polar": 0.8437,
+      "mean_rating": 4.015,
+      "mean_rating_when_positive": 4.288,
+      "mean_rating_when_negative": 3.153,
+      "rating_gap_pos_minus_neg": 1.135
+    },
+    "price_value": {
+      "reviews_mentioned": 9765,
+      "share_of_reviews": 0.4766,
+      "positive": 4666,
+      "negative": 1629,
+      "neutral": 3470,
+      "positive_share_of_polar": 0.7412,
+      "mean_rating": 3.807,
+      "mean_rating_when_positive": 4.142,
+      "mean_rating_when_negative": 3.351,
+      "rating_gap_pos_minus_neg": 0.791
+    },
+    "cleanliness": {
+      "reviews_mentioned": 9383,
+      "share_of_reviews": 0.4579,
+      "positive": 7769,
+      "negative": 926,
+      "neutral": 688,
+      "positive_share_of_polar": 0.8935,
+      "mean_rating": 3.917,
+      "mean_rating_when_positive": 4.194,
+      "mean_rating_when_negative": 2.087,
+      "rating_gap_pos_minus_neg": 2.107
+    },
+    "bathroom": {
+      "reviews_mentioned": 6993,
+      "share_of_reviews": 0.3413,
+      "positive": 3415,
+      "negative": 820,
+      "neutral": 2758,
+      "positive_share_of_polar": 0.8064,
+      "mean_rating": 3.804,
+      "mean_rating_when_positive": 4.242,
+      "mean_rating_when_negative": 2.624,
+      "rating_gap_pos_minus_neg": 1.617
+    },
+    "facilities": {
+      "reviews_mentioned": 5997,
+      "share_of_reviews": 0.2927,
+      "positive": 2905,
+      "negative": 520,
+      "neutral": 2572,
+      "positive_share_of_polar": 0.8482,
+      "mean_rating": 3.928,
+      "mean_rating_when_positive": 4.167,
+      "mean_rating_when_negative": 3.133,
+      "rating_gap_pos_minus_neg": 1.034
+    },
+    "noise": {
+      "reviews_mentioned": 5580,
+      "share_of_reviews": 0.2723,
+      "positive": 2856,
+      "negative": 1225,
+      "neutral": 1499,
+      "positive_share_of_polar": 0.6998,
+      "mean_rating": 3.939,
+      "mean_rating_when_positive": 4.3,
+      "mean_rating_when_negative": 3.235,
+      "rating_gap_pos_minus_neg": 1.065
+    },
+    "wifi": {
+      "reviews_mentioned": 2161,
+      "share_of_reviews": 0.1055,
+      "positive": 606,
+      "negative": 181,
+      "neutral": 1374,
+      "positive_share_of_polar": 0.77,
+      "mean_rating": 3.984,
+      "mean_rating_when_positive": 4.266,
+      "mean_rating_when_negative": 3.541,
+      "rating_gap_pos_minus_neg": 0.724
+    },
+    "parking": {
+      "reviews_mentioned": 1337,
+      "share_of_reviews": 0.0652,
+      "positive": 345,
+      "negative": 172,
+      "neutral": 820,
+      "positive_share_of_polar": 0.6673,
+      "mean_rating": 3.722,
+      "mean_rating_when_positive": 4.116,
+      "mean_rating_when_negative": 3.424,
+      "rating_gap_pos_minus_neg": 0.692
+    }
+  },
+  "validation": {
+    "spearman_negative_aspects_vs_rating": -0.4111,
+    "p_value": 0.0,
+    "note": "Negative correlation expected: more negatively-polarized aspects -> lower star rating."
+  }
+}

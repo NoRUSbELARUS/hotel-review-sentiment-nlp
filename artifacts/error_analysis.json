@@ -1,0 +1,132 @@
+{
+  "slices_by_length": [
+    {
+      "quartile": "Q1",
+      "char_length_range": [
+        59,
+        327
+      ],
+      "n_reviews": 916,
+      "f1": 0.9854,
+      "precision": 0.9835,
+      "recall": 0.9873
+    },
+    {
+      "quartile": "Q2",
+      "char_length_range": [
+        328,
+        522
+      ],
+      "n_reviews": 911,
+      "f1": 0.9826,
+      "precision": 0.9858,
+      "recall": 0.9795
+    },
+    {
+      "quartile": "Q3",
+      "char_length_range": [
+        523,
+        834
+      ],
+      "n_reviews": 917,
+      "f1": 0.9819,
+      "precision": 0.9786,
+      "recall": 0.9852
+    },
+    {
+      "quartile": "Q4",
+      "char_length_range": [
+        835,
+        11012
+      ],
+      "n_reviews": 918,
+      "f1": 0.9601,
+      "precision": 0.974,
+      "recall": 0.9466
+    }
+  ],
+  "confident_false_positives": [
+    {
+      "stars": 2,
+      "probability": 0.9941,
+      "text": "love patio restaurant small clean rooms, double occupancy means 2 twin beds, non-potable water bathroom bottles water fre, air, good room service, staff courteous efficient, excellent patio restaurant,"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9931,
+      "text": "perfect short stay stayed beginning august, right opposite vondelpark short walk leidseplein museum quarters close, helps tourist, staff friendly helpful.the hotel rooms quite congested, dÄcor minimalist no coffee maker mini bar room, hotel slightly overpriced short fallings, place located perfect short stay.atv- k,"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9907,
+      "text": "not wife stayed 2 weeks chosae hotel great location opposite hyde park, location great 10 minutes walk darling harbour circular quay 15 minutes walk, does fair pool jacuzzi roof, 2 bedroom apartment need complete reservation pictures 80 s probably time refurbished, reception bare grubby carpet lacks athmosphere, area o"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9904,
+      "text": "great service frustrating internet access, pros friendly helpful hotel staff clean rooms comfortable beds good on-site breakfast excellent appetizers comfortable lounge.cons just major pain hotel advertises speed internet access able access consulting service provider frustrating subsequent attempt, laptop able connect"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9894,
+      "text": "cosy lodge hotel location right water place, regretably renovation work waterside facia meant comfy lounge area open sofa windows sheeted stayed early november 07, views obtained cosy modern bar area.the hotel lodge style modern trendy bar restaurant despite opposites actually attract.on arrival expense valet parking e"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9888,
+      "text": "different experience stayed property december 2006 visit relatives kids city holiday season, stayed 4 nights.my experience really different expected 5 star hotel, stayed ritz season hotels usally really great.the doorman good helpful getting taxi.the spa small massage got good staff nice, work room excellent.1, came li"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9883,
+      "text": "doubtful return stayed park shore 2 times year.my trip went looking safe place convenient location, booked city view room got paid offered plenty toiletries lots space room bathroom closet, condition room fine.. clean did opt shower flip flops on.my second stay went friends upgraded oceanfront room, disappointed fact n"
+    },
+    {
+      "stars": 2,
+      "probability": 0.9845,
+      "text": "perfect location surprised husband trip new orleans june 2008 booked place d'armes based positive trip advisor reviews, echo said, location stellar, right bourbon street river right jackson square, able easily walk, best hotel, price decent, breakfast consisted coffee oj options store-bought pastries, good save bucks b"
+    }
+  ],
+  "confident_false_negatives": [
+    {
+      "stars": 4,
+      "probability": 0.0005,
+      "text": "doublebooking fiasco nice polite staff probably not position write review hotel beause did not stay doublebooking fiasco owl staff make moving hotel street liedse, got unhappy heard news receptionist, not nice person travelled way london dragging suitcases way hotel told ca n't stay, receptionist polite truly sorry dou"
+    },
+    {
+      "stars": 5,
+      "probability": 0.0023,
+      "text": "katrina life saver did not stay holiday inn hurricane forecast tempted ignore warnings not manager middle age blonde woman working early saturday evening 8/27/05, checked given papers regarding hotel not responsible no electricity water food, given paper sign released hotel sued family died, manager told immediately ca"
+    },
+    {
+      "stars": 4,
+      "probability": 0.0049,
+      "text": "reality check cool hotel disappointing service husband writing review casa camper hotel room, night saying past 72 hours trip advisor review thought we__Ç_éö write list grown long memory, review reality check booked hotel based glowing hotel ever__Ç reviews reality problem hotel, mixed feelings stay wanted share, splur"
+    },
+    {
+      "stars": 4,
+      "probability": 0.0064,
+      "text": "staff attitudes pros beach-the food quality+quantity room tours marinarium simply best cons desk attitudes terrible, went bed air conditioner room upstairs broken making lound noises like tapping fist table, went desk 9pm ask change room, rude guy heard instead resolving rpoblem started chatting random spanish friends "
+    },
+    {
+      "stars": 4,
+      "probability": 0.007,
+      "text": "quirky attractive good expensive little quirky experience depends lot room vary considerably, started room 110 dark stifling airless box sealed window completely overlooked courtyard bar, a/c useless no hot water, happens ask early morning room arrange following night guests arrive ask repair problems wo n't happen mov"
+    },
+    {
+      "stars": 4,
+      "probability": 0.018,
+      "text": "expected reading reviews hotel really expected lot got, stayed 4nights friday tuesday, ok free drink room living room great, food really disappointing no hot food demand like told cold boiled eggs toast breakfast weekend, asked fried eggs told no, tues morning available served nearly raw cold boiled, asked change rooms"
+    },
+    {
+      "stars": 4,
+      "probability": 0.0254,
+      "text": "mixed feelings started perfectly hotel, boutique chic kind w hotel half price, super impressed room bathroom tub fills ceiling, molten brown bath toiletries lush towels, notch, staying birthday weekend 2 nights, got room night tried watch movie remote control nor keyboard working tv n't internet tv, called desk sent n'"
+    },
+    {
+      "stars": 4,
+      "probability": 0.0301,
+      "text": "great service older facility review long overdue, aqua ocean tower anomaly, staff facility 4. renovation time things better did remodeled room n't know new ones supposed like.our room strong smell urine coming bathroom asked room, second room smelled badly mold air conditioner leaking created large pool water window, n"
+    }
+  ]
+}

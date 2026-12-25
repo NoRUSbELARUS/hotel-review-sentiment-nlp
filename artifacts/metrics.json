@@ -1,0 +1,274 @@
+{
+  "dataset": "TripAdvisor Hotel Reviews (andrewmvd / Kaggle, 20,491 labeled reviews)",
+  "rows_raw": 20491,
+  "rows_binary": 18307,
+  "neutral_3_star_excluded": 2184,
+  "binary_class_balance": {
+    "negative_1_2_star": 3214,
+    "positive_4_5_star": 15093,
+    "positive_prevalence": 0.8244
+  },
+  "split": "stratified 80/20 on 5-star label; 5-fold stratified CV on train only",
+  "cv_model_selection": {
+    "folds": 5,
+    "word_tfidf_reports": [
+      {
+        "model": "dummy",
+        "threshold": 0.5,
+        "roc_auc": 0.5,
+        "pr_auc": 0.8244,
+        "macro_f1": 0.4519,
+        "f1_positive": 0.9038,
+        "precision": 0.8244,
+        "recall": 1.0,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.8244,
+        "brier": 0.1756,
+        "oof_tuned_threshold": 0.05,
+        "oof_tuned_macro_f1": 0.4519
+      },
+      {
+        "model": "complement_nb",
+        "threshold": 0.5,
+        "roc_auc": 0.9809,
+        "pr_auc": 0.9957,
+        "macro_f1": 0.9076,
+        "f1_positive": 0.9665,
+        "precision": 0.9735,
+        "recall": 0.9595,
+        "balanced_accuracy": 0.9185,
+        "accuracy": 0.9451,
+        "brier": 0.0439,
+        "oof_tuned_threshold": 0.39,
+        "oof_tuned_macro_f1": 0.9134
+      },
+      {
+        "model": "logreg_balanced",
+        "threshold": 0.5,
+        "roc_auc": 0.9884,
+        "pr_auc": 0.9974,
+        "macro_f1": 0.9315,
+        "f1_positive": 0.9752,
+        "precision": 0.9818,
+        "recall": 0.9687,
+        "balanced_accuracy": 0.9421,
+        "accuracy": 0.9594,
+        "brier": 0.0398,
+        "oof_tuned_threshold": 0.46,
+        "oof_tuned_macro_f1": 0.9347
+      },
+      {
+        "model": "logreg",
+        "threshold": 0.5,
+        "roc_auc": 0.9882,
+        "pr_auc": 0.9973,
+        "macro_f1": 0.9072,
+        "f1_positive": 0.9711,
+        "precision": 0.9488,
+        "recall": 0.9945,
+        "balanced_accuracy": 0.8712,
+        "accuracy": 0.9512,
+        "brier": 0.0385,
+        "oof_tuned_threshold": 0.69,
+        "oof_tuned_macro_f1": 0.9355
+      },
+      {
+        "model": "calibrated_linear_svc",
+        "threshold": 0.5,
+        "roc_auc": 0.989,
+        "pr_auc": 0.9975,
+        "macro_f1": 0.9343,
+        "f1_positive": 0.9775,
+        "precision": 0.9728,
+        "recall": 0.9822,
+        "balanced_accuracy": 0.9265,
+        "accuracy": 0.9626,
+        "brier": 0.0276,
+        "oof_tuned_threshold": 0.62,
+        "oof_tuned_macro_f1": 0.9369
+      }
+    ],
+    "finalists": [
+      {
+        "model": "word+char_tfidf_logreg",
+        "threshold": 0.5,
+        "roc_auc": 0.9886,
+        "pr_auc": 0.9974,
+        "macro_f1": 0.9279,
+        "f1_positive": 0.9763,
+        "precision": 0.9635,
+        "recall": 0.9895,
+        "balanced_accuracy": 0.9066,
+        "accuracy": 0.9604,
+        "brier": 0.0306,
+        "oof_tuned_threshold": 0.63,
+        "oof_tuned_macro_f1": 0.9361
+      },
+      {
+        "model": "word_tfidf_calibrated_svc",
+        "threshold": 0.5,
+        "roc_auc": 0.989,
+        "pr_auc": 0.9975,
+        "macro_f1": 0.9343,
+        "f1_positive": 0.9775,
+        "precision": 0.9728,
+        "recall": 0.9822,
+        "balanced_accuracy": 0.9265,
+        "accuracy": 0.9626,
+        "brier": 0.0276,
+        "oof_tuned_threshold": 0.62,
+        "oof_tuned_macro_f1": 0.9369
+      }
+    ],
+    "selection_rule": "max OOF-tuned macro-F1 among finalists; Brier as tie-break",
+    "selected": "word_tfidf_calibrated_svc"
+  },
+  "final_cv": {
+    "model": "word_tfidf_calibrated_svc",
+    "threshold": 0.5,
+    "roc_auc": 0.989,
+    "pr_auc": 0.9975,
+    "macro_f1": 0.9343,
+    "f1_positive": 0.9775,
+    "precision": 0.9728,
+    "recall": 0.9822,
+    "balanced_accuracy": 0.9265,
+    "accuracy": 0.9626,
+    "brier": 0.0276,
+    "oof_tuned_threshold": 0.62,
+    "oof_tuned_macro_f1": 0.9369
+  },
+  "threshold_selection": {
+    "objective": "macro-F1 on 5-fold out-of-fold train predictions",
+    "threshold": 0.62
+  },
+  "test_reports": [
+    {
+      "model": "dummy (0.50)",
+      "threshold": 0.5,
+      "roc_auc": 0.5,
+      "pr_auc": 0.8244,
+      "macro_f1": 0.4519,
+      "f1_positive": 0.9038,
+      "precision": 0.8244,
+      "recall": 1.0,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8244,
+      "brier": 0.1756
+    },
+    {
+      "model": "word_tfidf_calibrated_svc (0.50)",
+      "threshold": 0.5,
+      "roc_auc": 0.9896,
+      "pr_auc": 0.9977,
+      "macro_f1": 0.9378,
+      "f1_positive": 0.9785,
+      "precision": 0.975,
+      "recall": 0.9821,
+      "balanced_accuracy": 0.932,
+      "accuracy": 0.9645,
+      "brier": 0.0263
+    },
+    {
+      "model": "word_tfidf_calibrated_svc (tuned)",
+      "threshold": 0.62,
+      "roc_auc": 0.9896,
+      "pr_auc": 0.9977,
+      "macro_f1": 0.9379,
+      "f1_positive": 0.9779,
+      "precision": 0.9807,
+      "recall": 0.9752,
+      "balanced_accuracy": 0.9425,
+      "accuracy": 0.9637,
+      "brier": 0.0263
+    }
+  ],
+  "calibration": {
+    "brier_score": 0.0263,
+    "bins": [
+      {
+        "bin": "[0.0,0.1)",
+        "count": 468,
+        "mean_predicted": 0.0186,
+        "observed_positive_rate": 0.0299
+      },
+      {
+        "bin": "[0.1,0.2)",
+        "count": 63,
+        "mean_predicted": 0.1449,
+        "observed_positive_rate": 0.1429
+      },
+      {
+        "bin": "[0.2,0.3)",
+        "count": 31,
+        "mean_predicted": 0.249,
+        "observed_positive_rate": 0.3226
+      },
+      {
+        "bin": "[0.3,0.4)",
+        "count": 32,
+        "mean_predicted": 0.3528,
+        "observed_positive_rate": 0.25
+      },
+      {
+        "bin": "[0.4,0.5)",
+        "count": 27,
+        "mean_predicted": 0.4534,
+        "observed_positive_rate": 0.4815
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "count": 30,
+        "mean_predicted": 0.5601,
+        "observed_positive_rate": 0.5333
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "count": 44,
+        "mean_predicted": 0.6512,
+        "observed_positive_rate": 0.5455
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "count": 48,
+        "mean_predicted": 0.7471,
+        "observed_positive_rate": 0.6458
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "count": 97,
+        "mean_predicted": 0.8568,
+        "observed_positive_rate": 0.9381
+      },
+      {
+        "bin": "[0.9,1.0)",
+        "count": 2822,
+        "mean_predicted": 0.9923,
+        "observed_positive_rate": 0.9933
+      }
+    ]
+  },
+  "rating_model": {
+    "model": "word_tfidf_multinomial_logreg",
+    "classes": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "accuracy": 0.6936,
+    "macro_f1": 0.6512,
+    "mae_stars": 0.3725,
+    "within_1_star_accuracy": 0.9522,
+    "dummy_majority_accuracy": 0.4945
+  },
+  "top_terms": {
+    "positive": [],
+    "negative": []
+  },
+  "aspect_validation": {
+    "spearman_negative_aspects_vs_rating": -0.4111,
+    "p_value": 0.0,
+    "note": "Negative correlation expected: more negatively-polarized aspects -> lower star rating."
+  }
+}
